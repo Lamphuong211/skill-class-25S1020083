@@ -32,3 +32,4 @@ if __name__ == "__main__":
     print(dang_ky("L01", "25S1020002"))  # True (đủ sĩ số 2)
     print(dang_ky("L01", "25S1020003"))  # False (lớp đầy)
     print(dang_ky("L99", "25S1020001"))  # False (lớp không tồn tại)
+    print("Tổng học phí:", xem_lop())
