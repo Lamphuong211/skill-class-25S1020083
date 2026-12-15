@@ -15,7 +15,12 @@ def dang_ky(ma_lop, ma_sv):
     return False
 
 def xem_lop():
-    pass
+    tong_sv = 0
+    for item in lop:
+        so_dk = len(item["ds_sv"])
+        tong_sv += so_dk
+        print(f"{item['ma']} - {item['ten']}: {so_dk}/{item['si_so']}")
+    return tong_sv * HOC_PHI
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
     pass
@@ -27,3 +32,4 @@ if __name__ == "__main__":
     print(dang_ky("L01", "25S1020002"))  # True (đủ sĩ số 2)
     print(dang_ky("L01", "25S1020003"))  # False (lớp đầy)
     print(dang_ky("L99", "25S1020001"))  # False (lớp không tồn tại)
+    print("Tổng học phí:", xem_lop())
