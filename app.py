@@ -48,3 +48,5 @@ if __name__ == "__main__":
     print(dang_ky("L01", "25S1020003"))  # False (lớp đầy)
     print(dang_ky("L99", "25S1020001"))  # False (lớp không tồn tại)
     print("Tổng học phí:", xem_lop())
+    print("Chuyển lớp hợp lệ:", chuyen_lop("25S1020001", "L01", "L02"))  # True
+    print("Chuyển lớp sai SV:", chuyen_lop("25S1020099", "L01", "L02"))  # False
