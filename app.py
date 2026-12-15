@@ -22,3 +22,8 @@ def chuyen_lop(ma_sv, lop_cu, lop_moi):
 
 if __name__ == "__main__":
     print("Đăng ký lớp kỹ năng")
+    print(dang_ky("L01", "25S1020001"))  # True
+    print(dang_ky("L01", "25S1020001"))  # False (đã có trong lớp)
+    print(dang_ky("L01", "25S1020002"))  # True (đủ sĩ số 2)
+    print(dang_ky("L01", "25S1020003"))  # False (lớp đầy)
+    print(dang_ky("L99", "25S1020001"))  # False (lớp không tồn tại)
